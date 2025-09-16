@@ -1,0 +1,358 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Navratri Wishes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet);
+      background-size: 600% 600%;
+      animation: rainbow 15s ease infinite;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    @keyframes rainbow {
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+
+    .container {
+      position: relative;
+      padding: 20px;
+      z-index: 1;
+    }
+
+    .gif {
+      max-width: 280px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px gold;
+      margin-top: 20px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-top: 20px;
+      background: linear-gradient(90deg, #ffd700, #ff8c00, #ff4500);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite;
+      white-space: pre-line;
+      font-weight: bold;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 10px #fff, 0 0 20px gold; }
+      50% { text-shadow: 0 0 25px orange, 0 0 40px red; }
+      100% { text-shadow: 0 0 10px #fff, 0 0 20px gold; }
+    }
+
+    /* Lights decoration */
+    .lights {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      z-index: 2;
+    }
+    .light {
+      width: 15px;
+      height: 25px;
+      border-radius: 50%;
+      background: yellow;
+      box-shadow: 0 0 10px yellow;
+      animation: blink 1s infinite alternate;
+    }
+    @keyframes blink {
+      from { opacity: 0.3; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1.1); }
+    }
+
+    .input-box {
+      margin-top: 20px;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #ff5722;
+      border-radius: 8px;
+      outline: none;
+      width: 60%;
+      max-width: 250px;
+    }
+    button {
+      padding: 10px 15px;
+      font-size: 16px;
+      background: #ff5722;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      margin-left: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e64a19;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #25D366;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-top: 15px;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .share-btn img {
+      width: 22px;
+      height: 22px;
+      margin-right: 8px;
+    }
+
+    /* Countdown */
+    .countdown {
+      font-size: 22px;
+      margin-top: 15px;
+      font-weight: bold;
+      text-shadow: 0 0 10px black;
+    }
+
+    /* Sparkle effect */
+    .sparkle {
+      position: fixed;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: white;
+      pointer-events: none;
+      z-index: 0;
+      animation: sparkleAnim 1s linear forwards;
+    }
+    @keyframes sparkleAnim {
+      from { transform: scale(1); opacity: 1; }
+      to { transform: scale(2); opacity: 0; }
+    }
+
+    /* Animated Diya */
+    .diya {
+      position: relative;
+      width: 80px;
+      height: 50px;
+      background: #8B4513;
+      border-radius: 0 0 80px 80px;
+      margin: 30px auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+    .flame {
+      position: absolute;
+      top: -40px;
+      left: 50%;
+      width: 20px;
+      height: 40px;
+      background: radial-gradient(circle at 50% 60%, yellow, orange, red);
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      transform: translateX(-50%);
+      animation: flicker 1s infinite alternate;
+      box-shadow: 0 0 15px orange;
+    }
+    @keyframes flicker {
+      0% { transform: translateX(-50%) scale(1); opacity: 0.8; }
+      50% { transform: translateX(-50%) scale(1.1); opacity: 1; }
+      100% { transform: translateX(-50%) scale(0.9); opacity: 0.9; }
+    }
+
+    /* Falling Flowers */
+    .flower {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      animation: fall linear forwards;
+      z-index: 0;
+      pointer-events: none;
+    }
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0.7;
+      }
+    }
+
+    /* Bottom flower border */
+    .flower-border {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      font-size: 28px;
+      text-align: center;
+      z-index: 1;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Background Music -->
+  <audio id="bgMusic" src="maa12.mp3" autoplay loop></audio>
+
+  <!-- Lights -->
+  <div class="lights" id="lightsRow"></div>
+
+  <div class="container">
+    <img src="maa3.gif" alt="maa3 GIF" class="gif">
+
+    <h1 id="wishText">✨ Happy Navratri ✨</h1>
+
+    <!-- Diya -->
+    <div class="diya">
+      <div class="flame"></div>
+    </div>
+
+    <div id="countdown" class="countdown"></div>
+
+    <div class="input-box">
+      <input type="text" id="nameInput" placeholder="Apna Naam Likhiye">
+      <button onclick="generateAndShare()">OK</button>
+    </div>
+
+    <div id="shareSection"></div>
+  </div>
+
+  <!-- Bottom flower border -->
+  <div class="flower-border">🌸🌺🌼🌸🌺🌼🌸🌺🌼🌸</div>
+
+  <script>
+    // Music play handling
+    const bgMusic = document.getElementById("bgMusic");
+    document.addEventListener("click", () => {
+      if(bgMusic.paused){ bgMusic.play().catch(()=>{}); }
+    });
+
+    // Lights
+    const lightsRow = document.getElementById("lightsRow");
+    const colors = ["red","yellow","green","blue","orange","pink","cyan"];
+    for(let i=0; i<20; i++){
+      const bulb = document.createElement("div");
+      bulb.className = "light";
+      bulb.style.background = colors[i % colors.length];
+      bulb.style.boxShadow = `0 0 15px ${colors[i % colors.length]}`;
+      bulb.style.animationDelay = (i*0.2)+"s";
+      lightsRow.appendChild(bulb);
+    }
+
+    // URL name
+    const params = new URLSearchParams(window.location.search);
+    const sender = params.get("name");
+
+    // Greetings
+    const greetings = ["✨ Happy Navratri ✨","✨ हैप्पी नवरात्रि ✨","✨ હેપી નવરાત્રી ✨"];
+    let index = 0;
+    setInterval(()=>{
+      document.getElementById("wishText").innerText = greetings[index] + (sender ? "\nFrom: " + sender : "");
+      index = (index + 1) % greetings.length;
+    }, 2000);
+    if(sender){ document.getElementById("wishText").innerText = greetings[0] + "\nFrom: " + sender; }
+
+    // Fireworks
+    function firework(x, y) {
+      for (let i = 0; i < 25; i++) {
+        const fw = document.createElement("div");
+        fw.style.position = "fixed";
+        fw.style.width = "5px";
+        fw.style.height = "5px";
+        fw.style.borderRadius = "50%";
+        fw.style.background = `hsl(${Math.random()*360},100%,50%)`;
+        fw.style.left = x + "px";
+        fw.style.top = y + "px";
+        document.body.appendChild(fw);
+        const angle = Math.random() * 2 * Math.PI;
+        const radius = Math.random() * 120 + 30;
+        const tx = radius * Math.cos(angle);
+        const ty = radius * Math.sin(angle);
+        fw.animate([{transform:`translate(0,0)`,opacity:1},{transform:`translate(${tx}px,${ty}px)`,opacity:0}],{duration:1200,easing:"ease-out"});
+        setTimeout(()=>fw.remove(),1200);
+      }
+    }
+    setInterval(()=>{firework(Math.random()*window.innerWidth, Math.random()*window.innerHeight/2);},800);
+
+    // Sparkles
+    function sparkle() {
+      const sp = document.createElement("div");
+      sp.className = "sparkle";
+      sp.style.left = Math.random() * window.innerWidth + "px";
+      sp.style.top = Math.random() * window.innerHeight + "px";
+      document.body.appendChild(sp);
+      setTimeout(()=>sp.remove(),1000);
+    }
+    setInterval(sparkle,150);
+
+    // Falling flowers
+    function createFlower() {
+      const flower = document.createElement("div");
+      flower.className = "flower";
+      flower.innerText = ["🌸","🌼","🌺","💮"][Math.floor(Math.random()*4)];
+      flower.style.left = Math.random() * window.innerWidth + "px";
+      flower.style.animationDuration = (3 + Math.random()*3) + "s";
+      document.body.appendChild(flower);
+      setTimeout(()=>flower.remove(),6000);
+    }
+    setInterval(createFlower, 500);
+
+    // Countdown
+    const countdownEl = document.getElementById("countdown");
+    function updateCountdown(){
+      const target = new Date("2025-09-22T00:00:00").getTime();
+      const now = new Date().getTime();
+      const diff = target - now;
+      if(diff <= 0){
+        countdownEl.innerText = "🎉 Navratri Mubarak! 🎉";
+        for(let i=0;i<5;i++){ setTimeout(()=>{firework(window.innerWidth/2, window.innerHeight/3);}, i*500);}
+        return;
+      }
+      const days = Math.floor(diff / (1000*60*60*24));
+      const hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+      const minutes = Math.floor((diff % (1000*60*60))/(1000*60));
+      const seconds = Math.floor((diff % (1000*60))/1000);
+      countdownEl.innerText = `⏳ ${days} Days ${hours} Hrs ${minutes} Min ${seconds} Sec left`;
+    }
+    setInterval(updateCountdown,1000);
+    updateCountdown();
+
+    // Share button
+    function generateAndShare(){
+      const name = document.getElementById("nameInput").value.trim();
+      if(name){
+        const link = window.location.origin + window.location.pathname + "?name=" + encodeURIComponent(name);
+        document.getElementById("shareSection").innerHTML = `
+          <a class="share-btn" href="https://wa.me/?text=✨ Happy Navratri from ${encodeURIComponent(name)} ✨%0A${encodeURIComponent(link)}" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Logo">
+            Share on WhatsApp
+          </a>
+        `;
+        if(navigator.share){
+          navigator.share({title:"Navratri Wishes",text:"✨ Happy Navratri from "+name+" ✨",url:link}).catch(()=>{});
+        }
+      } else { alert("Please enter your name!"); }
+    }
+  </script>
+</body>
+</html>
+<ins style="width: 468px;height:60px" data-width="468" data-height="60" class="x79807834a6" data-domain="//data156.click" data-affquery="/bf555cfe92e066348ab6/79807834a6/?placementName=default"><script src="//data156.click/js/responsive.js" async></script></ins>
+<ins style="width: 468px;height:60px" data-width="468" data-height="60" class="x79807834a6" data-domain="//data156.click" data-affquery="/bf555cfe92e066348ab6/79807834a6/?placementName=default"><script src="//data156.click/js/responsive.js" async></script></ins>
